@@ -1,0 +1,11 @@
+# Archivos temporales de Office
+~$*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales varios
+*.tmp
+*.bak

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Ruta del Vino de Rueda · Newsletter 21 jun 2026</title>
+<style>
+  body {
+    margin: 0;
+    padding: 24px 12px;
+    background: #e7ddcc;
+    font-family: Helvetica, Arial, sans-serif;
+    color: #26221d;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f5efe4;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.22);
+  }
+  /* CABECERA */
+  .header {
+    background: #1c1a17;
+    color: #efe6d4;
+    padding: 40px 36px 30px;
+    text-align: center;
+  }
+  .header .kicker {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #c2a25c;
+    margin: 0 0 14px;
+  }
+  .header h1 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 29px;
+    line-height: 1.25;
+    font-weight: normal;
+    color: #f5efe4;
+  }
+  .header .date {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: #b9ac8f;
+    font-style: italic;
+  }
+  /* FOTO DE APERTURA */
+  .hero-img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    background:
+      linear-gradient(rgba(28,26,23,0.18), rgba(28,26,23,0.45)),
+      linear-gradient(135deg, #6f5a33 0%, #97803f 45%, #c2a25c 100%);
+    position: relative;
+  }
+  .hero-img span {
+    position: absolute;
+    left: 0; right: 0; bottom: 14px;
+    text-align: center;
+    color: #f5efe4;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: .5px;
+    text-shadow: 0 1px 4px rgba(0,0,0,.4);
+  }
+  .content { padding: 30px 36px 8px; }
+  .intro { font-size: 16px; margin: 0 0 28px; color: #3b352d; }
+  /* TÍTULOS DE SECCIÓN */
+  .section-title {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8a6f33;
+    margin: 36px 0 4px;
+  }
+  .section-rule {
+    height: 1px;
+    background: #c2a25c;
+    border: 0;
+    margin: 0 0 20px;
+    opacity: .7;
+  }
+  /* LOS 5 */
+  .five { counter-reset: item; margin: 0 0 8px; padding: 0; list-style: none; }
+  .five li {
+    counter-increment: item;
+    position: relative;
+    padding: 16px 0 16px 50px;
+    border-bottom: 1px solid #e0d4bd;
+  }
+  .five li:last-child { border-bottom: none; }
+  .five li::before {
+    content: counter(item);
+    position: absolute;
+    left: 0; top: 14px;
+    width: 34px; height: 34px;
+    background: #1c1a17;
+    color: #c2a25c;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 34px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+  }
+  .five h3 {
+    margin: 0 0 5px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    font-weight: normal;
+    color: #26221d;
+  }
+  .five p { margin: 0 0 7px; font-size: 14px; color: #5c554a; }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    background: #2c352b;
+    color: #d9c79a;
+    padding: 3px 9px;
+    border-radius: 3px;
+    margin-bottom: 7px;
+  }
+  a.fuente {
+    font-size: 12px;
+    color: #8a6f33;
+    text-decoration: none;
+    border-bottom: 1px dotted #b79a55;
+  }
+  /* TEMA DE LA SEMANA */
+  .hero {
+    background: #efe6d4;
+    border-left: 3px solid #c2a25c;
+    padding: 20px 22px;
+    border-radius: 0 6px 6px 0;
+    margin: 0 0 18px;
+  }
+  h2.block {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 22px;
+    color: #26221d;
+    margin: 0 0 10px;
+    font-weight: normal;
+  }
+  .block-body { font-size: 15px; margin: 0 0 10px; color: #3b352d; }
+  /* AGENDA */
+  .agenda { margin: 0; padding: 0; list-style: none; }
+  .agenda li {
+    padding: 12px 0;
+    border-bottom: 1px solid #e0d4bd;
+    font-size: 14px;
+    color: #3b352d;
+  }
+  .agenda li:last-child { border-bottom: none; }
+  .agenda strong { color: #8a6f33; }
+  /* CTA */
+  .cta { text-align: center; margin: 34px 0 10px; }
+  .cta a {
+    display: inline-block;
+    background: #1c1a17;
+    color: #efe6d4;
+    text-decoration: none;
+    padding: 14px 34px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .signoff {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    color: #8a6f33;
+    margin: 26px 0 8px;
+  }
+  /* PIE */
+  .footer {
+    background: #1c1a17;
+    padding: 26px 36px;
+    font-size: 11px;
+    color: #9b8f78;
+    text-align: center;
+    line-height: 1.6;
+  }
+  .footer .wim {
+    color: #c2a25c;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 10px;
+    display: block;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="header">
+      <p class="kicker">Newsletter semanal · Enoturismo</p>
+      <h1>La Ruta del Vino de Rueda</h1>
+      <p class="date">Domingo, 21 de junio de 2026</p>
+    </div>
+
+    <div class="hero-img" role="img" aria-label="Viñedo de verdejo al atardecer sobre suelos pedregosos">
+      <span>El viñedo de verdejo a la hora dorada</span>
+    </div>
+
+    <div class="content">
+
+      <p class="intro">Hola:<br><br>
+      Junio es nuestro mes. El sol calienta los suelos pedregosos, las viñas están en
+      plena faena y, te lo decimos de corazón, da gusto recibir a quien se acerca con
+      ganas de descubrir el verdejo. Toma asiento, que te ponemos al día.</p>
+
+      <!-- SECCIÓN OBLIGATORIA Y PRIMERA -->
+      <p class="section-title">Los 5 de la semana</p>
+      <hr class="section-rule">
+      <ol class="five">
+        <li>
+          <span class="tag">Internacional</span>
+          <h3>El verdejo conquista nueve mercados</h3>
+          <p>La D.O. Rueda celebra el World Verdejo Day con acciones en nueve mercados
+          —de México y EE. UU. a Suiza, Alemania o los Países Bajos— durante todo "el mes del verdejo".</p>
+          <a class="fuente" href="https://www.vinetur.com/20260604102045/la-do-rueda-lleva-el-world-verdejo-day-a-nueve-mercados-internacionales.html" target="_blank" rel="noopener">Fuente: Vinetur &rarr;</a>
+        </li>
+        <li>
+          <span class="tag">Viñedo</span>
+          <h3>El proyecto Atlas rescata 31 viñedos históricos</h3>
+          <p>Un atlas digital interpretativo —con geolocalización, audiovisuales y códigos
+          QR— para descubrir qué hace única a cada una de las 31 viñas singulares de la Ruta.</p>
+          <a class="fuente" href="https://www.valladolidplural.com/articulo/provincia/paisaje-hecho-enoturismo-ruta-vino-rueda-dibuja-gran-mapa-vinedo-singular-espanol/20260525172205070607.html" target="_blank" rel="noopener">Fuente: Valladolid Plural &rarr;</a>
+        </li>
+        <li>
+          <span class="tag">Enoturismo</span>
+          <h3>Rueda avanza hacia la distinción SICTED</h3>
+          <p>El Consorcio trabaja para lograr el sello de calidad turística, cuidando la
+          experiencia desde que el visitante aparca hasta la última copa.</p>
+          <a class="fuente" href="https://www.noticiasdelvino.com/actualidad/2026/04/15/la-ruta-del-vino-de-rueda-avanza-hacia-su-distincion-como-destino-sicted-en-el-marco-del-nuevo-modelo-de-turismo-sostenible-75484/" target="_blank" rel="noopener">Fuente: Noticias del Vino &rarr;</a>
+        </li>
+        <li>
+          <span class="tag">Internacional</span>
+          <h3>Distribuidores neerlandeses visitan la Ruta</h3>
+          <p>Un grupo de distribuidores de los Países Bajos visitará la D.O. Rueda los
+          días 24 y 25 de junio. Aquí se viene a compartir.</p>
+          <a class="fuente" href="https://dorueda.com/junio-un-mes-muy-internacional-para-la-d-o-rueda/" target="_blank" rel="noopener">Fuente: D.O. Rueda &rarr;</a>
+        </li>
+        <li>
+          <span class="tag">Cata</span>
+          <h3>Bodegas abiertas en La Seca, Nava del Rey y Serrada</h3>
+          <p>Durante todo junio, catas comentadas, visitas guiadas y experiencias en
+          viñedo en los municipios del corazón de la D.O.</p>
+          <a class="fuente" href="https://dorueda.com/el-mes-del-verdejo" target="_blank" rel="noopener">Fuente: D.O. Rueda &rarr;</a>
+        </li>
+      </ol>
+
+      <p class="section-title">El tema de la semana</p>
+      <hr class="section-rule">
+      <div class="hero">
+        <h2 class="block">El verdejo, de Rueda al mundo</h2>
+        <p class="block-body">Esta semana nuestra uva ha cruzado fronteras. La D.O. Rueda
+        ha celebrado el <strong>World Verdejo Day</strong> con acciones especiales en nueve
+        mercados, convirtiendo todo el mes en una pequeña fiesta del blanco que tanto
+        queremos. Que medio mundo brinde con verdejo nos llena de orgullo, pero la mejor
+        copa sigue estando aquí, a la sombra de una bodega, con el viñedo a la vista. Y a
+        esa te invitamos nosotros.</p>
+        <a class="fuente" href="https://www.vinetur.com/20260604102045/la-do-rueda-lleva-el-world-verdejo-day-a-nueve-mercados-internacionales.html" target="_blank" rel="noopener">Amplía la noticia en Vinetur &rarr;</a>
+      </div>
+
+      <p class="section-title">El apunte del anfitrión</p>
+      <hr class="section-rule">
+      <p class="block-body">Si vienes estas semanas, no te quedes solo en la cata: ahora
+      puedes recorrer el <strong>Atlas de Viñedos Históricos</strong>, un proyecto pionero
+      que rescata 31 viñas singulares de la Ruta. Con tu móvil y un código QR vas
+      entendiendo qué hace única a cada una: su suelo, su edad, su historia. Ve a media
+      tarde, cuando la luz cae de lado sobre las cepas. Haznos caso.</p>
+      <a class="fuente" href="https://www.valladolidplural.com/articulo/provincia/paisaje-hecho-enoturismo-ruta-vino-rueda-dibuja-gran-mapa-vinedo-singular-espanol/20260525172205070607.html" target="_blank" rel="noopener">Conoce el proyecto Atlas &rarr;</a>
+
+      <p class="section-title">Para tu agenda</p>
+      <hr class="section-rule">
+      <ul class="agenda">
+        <li><strong>Todo junio · Bodegas abiertas.</strong> Catas, visitas guiadas y
+        experiencias en viñedo en La Seca, Nava del Rey y Serrada. Reserva con un día de margen.
+        <br><a class="fuente" href="https://dorueda.com/el-mes-del-verdejo" target="_blank" rel="noopener">Fuente: D.O. Rueda &rarr;</a></li>
+        <li><strong>24 y 25 de junio · Visitas internacionales.</strong> Recibimos a un
+        grupo de distribuidores neerlandeses.
+        <br><a class="fuente" href="https://dorueda.com/junio-un-mes-muy-internacional-para-la-d-o-rueda/" target="_blank" rel="noopener">Fuente: D.O. Rueda &rarr;</a></li>
+        <li><strong>En marcha · Sello SICTED.</strong> La Ruta avanza hacia la distinción
+        de calidad turística, para que todo esté a la altura.
+        <br><a class="fuente" href="https://www.noticiasdelvino.com/actualidad/2026/04/15/la-ruta-del-vino-de-rueda-avanza-hacia-su-distincion-como-destino-sicted-en-el-marco-del-nuevo-modelo-de-turismo-sostenible-75484/" target="_blank" rel="noopener">Fuente: Noticias del Vino &rarr;</a></li>
+      </ul>
+
+      <div class="cta">
+        <a href="https://www.rutadelvinoderueda.com/" target="_blank" rel="noopener">Planifica tu visita</a>
+      </div>
+
+      <p class="signoff">Hasta el próximo domingo,<br>La Ruta del Vino de Rueda</p>
+
+    </div>
+
+    <div class="footer">
+      <span class="wim">El vino solo se disfruta con moderación</span>
+      Contenido dirigido a mayores de 18 años. Disfruta del vino con moderación: el
+      consumo responsable también es parte de nuestra cultura.<br><br>
+      Proyecto independiente de práctica de clase, sin vínculo oficial con la D.O. Rueda
+      ni con la asociación de la Ruta.<br><br>
+      Recibes este correo porque te uniste a la newsletter de la Ruta del Vino de Rueda.
+      Puedes darte de baja cuando quieras.
+    </div>
+
+  </div>
+</body>
+</html>
